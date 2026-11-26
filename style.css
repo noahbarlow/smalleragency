@@ -6,11 +6,13 @@
 :root{
   --ink:#080909;
   --white:#fbfbf7;
-  --paper:#e1d4c7;
+  --chalk:#f2efe4;
+  --paper:var(--chalk);
   --indigo:#404885;
   --indigo-deep:#171b54;
   --powder:#b8c7eb;
   --acid:#e2ff08;
+  --paper-citron:radial-gradient(ellipse at 99% 13%,var(--acid) 0%,#ecf88b 12%,var(--paper) 45%);
   --olive:#8f9103;
   --orange:#ef3d00;
   --cherry:#290506;
@@ -70,10 +72,9 @@ em{font-weight:400}
 .hero-art-label{position:absolute;z-index:8;right:0;top:-2.4rem;padding:.7rem .9rem;background:var(--acid);color:var(--ink);font-size:.62rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
 .hero-art-label span{font-size:1rem;margin-right:.45rem}
 
-.hello{display:grid;grid-template-columns:.84fr 1.16fr;gap:clamp(4rem,9vw,11rem);padding:clamp(7rem,12vw,13rem) var(--pad);background:var(--paper)}
+.hello{display:grid;grid-template-columns:.84fr 1.16fr;gap:clamp(4rem,9vw,11rem);padding:clamp(7rem,12vw,13rem) var(--pad);background:var(--paper) var(--paper-citron)}
 .hello-head{display:flex;min-height:35rem;flex-direction:column;justify-content:space-between}
 .hello h2{font-family:var(--serif);font-size:clamp(5.8rem,10.5vw,12.5rem);line-height:.75;letter-spacing:-.045em}
-.hello h2 em{color:var(--indigo)}
 .hello-copy{align-self:center;max-width:53rem;padding-right:clamp(0rem,4vw,5rem)}
 .hello-lead{font-family:var(--serif);font-size:clamp(2.35rem,4.35vw,5.25rem);line-height:.98;letter-spacing:-.025em;margin-bottom:2.4rem}
 .hello-copy>p:not(.hello-lead){max-width:39rem;font-size:clamp(1rem,1.13vw,1.25rem)}
@@ -93,7 +94,6 @@ em{font-weight:400}
 .work-intro{position:relative;min-height:100svh;display:grid;grid-template-columns:.82fr 1.18fr;overflow:hidden;padding:var(--pad);background:var(--ink);color:var(--white)}
 .work-intro-copy{position:relative;z-index:5;display:flex;min-width:0;flex-direction:column;justify-content:space-between;padding-bottom:1rem}
 .work-intro h2{font-family:var(--serif);font-size:clamp(6rem,10.5vw,12.5rem);line-height:.76;letter-spacing:-.045em}
-.work-intro h2 em{color:var(--acid)}
 .work-intro-copy>p:last-child{max-width:22rem;font-size:.88rem;line-height:1.5}
 .work-intro-art{position:relative;min-width:0;min-height:calc(100svh - var(--pad)*2)}
 .work-intro-art img{position:absolute;object-fit:cover}
@@ -106,7 +106,6 @@ em{font-weight:400}
 .case-copy{display:grid;grid-template-columns:.9fr 1.1fr;min-height:56vh;padding:clamp(5.5rem,9vw,10rem) var(--pad);gap:8vw}
 .case-copy>div:first-child{display:flex;flex-direction:column;justify-content:space-between}
 .case h2,.mini-case h2{font-family:var(--serif);font-size:clamp(6rem,10.5vw,12rem);line-height:.72;letter-spacing:-.045em}
-.case h2 em{color:var(--orange)}
 .case-story{align-self:end;max-width:39rem}
 .case-line{font-family:var(--serif);font-size:clamp(2.45rem,4.5vw,5.2rem);line-height:.98;letter-spacing:-.02em;margin-bottom:1.8rem}
 .case-story>p:not(.case-line):not(.scope){max-width:35rem;font-size:clamp(1rem,1.12vw,1.2rem)}
@@ -175,7 +174,6 @@ em{font-weight:400}
 .dime-feature{display:grid;grid-template-columns:.82fr 1.18fr;min-height:90vh;background:#43144e;color:var(--white)}
 .dime-feature-copy{display:flex;flex-direction:column;justify-content:space-between;padding:clamp(3.5rem,6vw,7rem) var(--pad)}
 .dime-feature-copy h2{font-family:var(--serif);font-size:clamp(5.5rem,9vw,10.5rem);font-weight:400;line-height:.72;letter-spacing:-.045em}
-.dime-feature-copy h2 em{color:var(--acid)}
 .dime-feature-copy>div{max-width:34rem}
 .dime-feature-line{margin-bottom:1.4rem;font-family:var(--serif);font-size:clamp(2rem,3.3vw,3.8rem);line-height:1}
 .dime-feature-copy>div>p:not(.dime-feature-line){max-width:30rem;font-size:clamp(.9rem,1.05vw,1.1rem)}
@@ -187,7 +185,6 @@ em{font-weight:400}
 .thinking{padding:clamp(6.5rem,10vw,11rem) var(--pad);background:var(--paper)}
 .thinking-head{display:grid;grid-template-columns:.48fr 1.02fr .5fr;gap:5vw;align-items:end;margin-bottom:clamp(4rem,7vw,7rem)}
 .thinking h2{font-family:var(--serif);font-size:clamp(4.8rem,8vw,9.5rem);line-height:.78;letter-spacing:-.04em}
-.thinking h2 em{color:var(--indigo)}
 .thinking-head>p:last-child{max-width:22rem;font-size:.9rem}
 .thinking-grid{display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);gap:clamp(1.25rem,2.4vw,2.75rem);align-items:start}
 .thinking-lead{display:grid;grid-template-rows:auto 1fr;min-width:0;align-self:start;background:var(--white)}
@@ -209,7 +206,6 @@ em{font-weight:400}
 .services{display:grid;grid-template-columns:.72fr 1.28fr;gap:8vw;padding:clamp(7rem,11vw,13rem) var(--pad);background:var(--white)}
 .services-title{position:sticky;top:4rem;align-self:start}
 .services h2{font-family:var(--serif);font-size:clamp(5rem,8vw,9.5rem);line-height:.79;letter-spacing:-.04em;margin-top:3rem}
-.services h2 em{color:var(--indigo)}
 .services-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
 .services-list li{display:grid;grid-template-columns:4rem .85fr 1fr;gap:clamp(1rem,3vw,4rem);align-items:start;padding:clamp(2.5rem,4vw,4.75rem) 0;border-bottom:1px solid var(--ink)}
 .service-number{font-family:var(--sans);font-size:.62rem;font-weight:700;letter-spacing:.08em}
@@ -232,7 +228,6 @@ em{font-weight:400}
 .studio-copy{position:relative;z-index:3;max-width:74rem}
 .studio-copy .eyebrow{color:var(--acid)}
 .studio-copy h2{font-family:var(--serif);font-size:clamp(4.8rem,8.6vw,10.2rem);line-height:.8;letter-spacing:-.04em;margin:clamp(3rem,5vw,6rem) 0 2.5rem}
-.studio-copy h2 em{color:var(--acid)}
 .studio-copy>p:not(.eyebrow){max-width:40rem;font-size:clamp(1rem,1.2vw,1.3rem);margin-bottom:2.4rem}
 .studio-proof{position:relative;z-index:3;align-self:end;justify-self:end;display:flex;align-items:flex-end;gap:1.4rem;max-width:25rem;padding:1.25rem;background:var(--acid);color:var(--ink);transform:rotate(1.5deg)}
 .studio-proof strong{font-family:var(--sans);font-size:clamp(4.5rem,7vw,8rem);font-weight:700;line-height:.65;letter-spacing:-.075em}
@@ -241,7 +236,6 @@ em{font-weight:400}
 .contact{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;padding:var(--pad);background:linear-gradient(135deg,#ebff27 0,var(--acid) 50%,#b9c506 100%);color:var(--ink)}
 .contact-copy{position:relative;z-index:3;max-width:80vw}
 .contact h2{font-family:var(--serif);font-size:clamp(5.5rem,10.5vw,12.4rem);line-height:.76;letter-spacing:-.05em;margin:clamp(5rem,9vw,9rem) 0 2.5rem}
-.contact h2 em{font-style:normal;font-family:var(--sans);font-weight:700;letter-spacing:-.075em}
 .contact-copy>p:not(.eyebrow){max-width:37rem;font-size:clamp(1rem,1.2vw,1.3rem);margin-bottom:2.3rem}
 .contact-link{display:inline-flex;gap:2rem;padding-bottom:.5rem;border-bottom:1px solid currentColor;font-size:clamp(.9rem,1.2vw,1.25rem)}
 .contact-note{position:absolute;right:var(--pad);top:35%;width:20rem;padding:1.1rem;background:var(--indigo-deep);color:var(--white);font-family:var(--serif);font-size:clamp(1.7rem,2.4vw,2.8rem);line-height:.95;transform:rotate(-3deg)}
@@ -411,3 +405,32 @@ em{font-weight:400}
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
   .hero-image{clip-path:none}
 }
+
+/* Two-tone display headings: serif setup, Objectivity Bold colour break.
+   Fit the second line to its real column; never squeeze the glyphs to fit. */
+h2.accent-heading{container-type:inline-size;min-inline-size:0;line-height:.93}
+.heading-accent{
+  display:block;
+  margin-block-start:.21em;
+  color:var(--heading-accent-color,var(--indigo));
+  font-family:var(--sans);
+  font-style:normal;
+  font-weight:700;
+  font-size:.84em;
+  font-size:min(.9em,max(var(--heading-accent-floor,2.15rem),var(--heading-accent-fit,15cqi)));
+  line-height:1.02;
+  letter-spacing:-.045em;
+  overflow-wrap:normal;
+  word-break:normal;
+  hyphens:none;
+  text-wrap:balance
+}
+.hello .heading-accent{--heading-accent-fit:19cqi}
+.work-intro .heading-accent{--heading-accent-fit:19cqi;--heading-accent-color:var(--acid)}
+.case .heading-accent{--heading-accent-fit:30cqi;--heading-accent-color:var(--orange)}
+.dime-feature-copy .heading-accent{--heading-accent-fit:48cqi;--heading-accent-color:var(--acid)}
+.thinking .heading-accent{--heading-accent-fit:12.4cqi}
+.services .heading-accent{--heading-accent-fit:14.4cqi}
+.studio-copy .heading-accent{--heading-accent-fit:11cqi;--heading-accent-floor:1.875rem;--heading-accent-color:var(--acid)}
+@media(max-width:760px){.studio-copy h2.accent-heading{font-size:clamp(2.75rem,14.1vw,4.55rem)}}
+.contact .heading-accent{--heading-accent-fit:13cqi;--heading-accent-color:currentColor}

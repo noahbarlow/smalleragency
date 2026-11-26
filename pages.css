@@ -573,3 +573,29 @@
   .resource-copy{min-height:25rem}
   .article-pull{font-size:4.1rem}
 }
+
+/* Bold colour breaks on the current page templates. Keep coloured editorial
+   phrases distinct from ordinary, same-colour italic emphasis in the body. */
+:is(.page-hero:not(.work-hero-v2) h1,.section-intro h2,.text-grid h2,.project-feature-copy h2,.founder-copy h2,.case-hero h1,.case-chapter h2,.thinking-hub-copy h1,.utility-hero h1,.download-panel h3):has(>em){
+  container-type:inline-size;
+  min-inline-size:0;
+  line-height:.95
+}
+:is(.page-hero:not(.work-hero-v2) h1,.section-intro h2,.text-grid h2,.project-feature-copy h2,.founder-copy h2,.case-hero h1,.case-chapter h2,.thinking-hub-copy h1,.utility-hero h1,.download-panel h3)>em{
+  font-family:var(--sans);
+  font-style:normal;
+  font-weight:700;
+  font-size:.76em;
+  font-size:min(.82em,16cqi);
+  line-height:1.06;
+  letter-spacing:-.045em;
+  overflow-wrap:normal;
+  word-break:normal;
+  hyphens:none
+}
+:is(.page-hero:not(.work-hero-v2) h1,.section-intro h2,.text-grid h2,.project-feature-copy h2,.founder-copy h2,.case-chapter h2,.utility-hero h1)>br:has(+em){display:none}
+:is(.page-hero:not(.work-hero-v2) h1,.section-intro h2,.text-grid h2,.project-feature-copy h2,.founder-copy h2,.case-chapter h2,.utility-hero h1)>br+em,
+:is(.thinking-hub-copy h1,.case-hero h1)>em{display:block;margin-block-start:.20em}
+.thinking-hub-copy h1{max-width:none}
+.thinking-hub-copy h1>em{font-size:min(.74em,15cqi);text-wrap:balance}
+.page-section--indigo .text-grid h2 em{color:var(--acid)}

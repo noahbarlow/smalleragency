@@ -60,11 +60,11 @@ The palette is broad enough to create rhythm, but every surface still needs one 
 |---|---:|---|
 | `ink` | `#080909` | Primary text, dark fields, rules and high-contrast actions |
 | `white` | `#FBFBF7` | Clean image stages, reversed text and occasional quiet fields |
-| `paper` | `#E1D4C7` | Default warm background |
+| `chalk` / `paper` | `#F2EFE4` | Default light reading and portfolio ground; replaces the warm beige |
 | `indigo` | `#404885` | Primary brand colour and editorial emphasis |
 | `indigo-deep` | `#171B54` | Immersive hero and section fields |
 | `powder` | `#B8C7EB` | Quiet contrast and supporting fields |
-| `acid` | `#E2FF08` | Action, proof and moments that must be noticed |
+| `acid` / Citron | `#E2FF08` | Action, proof and the concentrated colour at the edge of Chalk/Citron |
 
 ### Supporting fields
 
@@ -79,12 +79,12 @@ The palette is broad enough to create rhythm, but every surface still needs one 
 
 ### Colour behaviour
 
-1. **Paper + Ink** is the default reading condition.
+1. **Chalk + Ink** is the default reading condition.
 2. **Indigo Deep + white** is the primary immersive condition.
 3. **Acid is a signal.** Use it for action, proof, selection or a decisive phrase. It should not decorate every page.
 4. Olive, Orange, Cherry and Green create chapters or let client work lead. Use one at a time.
 5. White on Paper can look accidental. If a light panel needs to stand out, use Acid, Indigo, an image or a clearly structured rule system instead.
-6. Flat fields are the document default. A restrained Indigo gradient is reserved for digital hero moments, where it creates depth behind real work.
+6. Flat Chalk is the light default. On a digital feature, **Chalk/Citron** lets Citron gather at one edge and fade into Chalk. Keep the reading area predominantly Chalk. Do not repeat the gradient across consecutive sections or put it behind colour-critical client imagery. Flat fields remain the document default; reserve the Indigo gradient for large digital features.
 7. Client work keeps its own colour. Do not force every project through a Smaller colour wash.
 
 ### Accessible pairings
@@ -120,7 +120,7 @@ Recommended settings:
 | Print cover | `58–76 pt` | `0.78–0.86` | `-0.035em` |
 | Print section | `34–50 pt` | `0.84–0.92` | `-0.025em` |
 
-The italic is an editorial voice, not a script flourish. It can carry a second thought or human counterpoint, but it remains large, legible and structurally aligned.
+Use italic for editorial emphasis when the text stays the same colour. A colour change within a display heading uses Objectivity Bold instead.
 
 ### Objectivity — force, body and utility
 
@@ -156,6 +156,10 @@ Objectivity Bold:  overhead.
 
 Do not apply this recipe to every page. A single-family headline is often the more confident choice. The contrast must support meaning, not prove that two fonts were installed.
 
+**Colour-break rule — web and print.** When part of a display headline changes colour, that phrase switches to **Objectivity Bold (700), upright**. The setup can stay Instrument Serif. The accent should read as display type, never as a subtitle or a coloured serif italic. Example: “More of the budget” in white Instrument Serif; “reaches the work.” in Acid Objectivity Bold.
+
+Set stacked accents in their own line box, with space for the serif descenders. Start around `1.02` leading and `-0.045em` tracking for the bold line, then fit optically. On a narrow column, size to the measure or wrap at whole words. Do not squeeze the type to preserve a desktop break. This rule applies to display headings, not body emphasis, utility labels or type inside client artwork.
+
 ### Type safeguards
 
 - Never allow a word to break mid-word.
@@ -190,11 +194,13 @@ The layout is an edited wall of arguments and proof. It is not a component libra
 :root {
   --ink: #080909;
   --white: #fbfbf7;
-  --paper: #e1d4c7;
+  --chalk: #f2efe4;
+  --paper: var(--chalk);
   --indigo: #404885;
   --indigo-deep: #171b54;
   --powder: #b8c7eb;
   --acid: #e2ff08;
+  --paper-citron: radial-gradient(ellipse at 99% 13%, var(--acid) 0%, #ecf88b 12%, var(--paper) 45%);
   --olive: #8f9103;
   --orange: #ef3d00;
   --cherry: #290506;
@@ -410,7 +416,7 @@ All Smaller-owned PDFs, proposals, reports, playbooks and decks use this system.
 - Logo upper-left.
 - Document type/date upper-right.
 - One large title, usually two to five lines.
-- Use the serif/sans pairing only when the contrast adds meaning.
+- Use the serif/sans pairing only when the contrast adds meaning. Any colour break within a display title uses upright Objectivity Bold.
 - Prepared-for information sits low and quiet.
 - Do not put a decorative rule against the logo.
 
@@ -484,9 +490,10 @@ Every major page and case study needs its own 1200 × 630 px Open Graph image.
 
 - [ ] Correct supplied logo, used once per surface?
 - [ ] Instrument Serif and Objectivity loaded and embedded?
-- [ ] Palette matches the tokens in this file?
+- [ ] Palette matches the tokens in this file? Flat Chalk is the default; Citron stays at the edge on feature gradients.
 - [ ] One dominant visual idea per page or section?
 - [ ] Display type has no collisions, clipping, mid-word breaks or accidental orphans?
+- [ ] Coloured phrases in display headings use upright Objectivity Bold?
 - [ ] Body copy is comfortably readable?
 - [ ] White panels on Paper have a real reason to exist?
 - [ ] Tall work is shown in full when cropping would hide the design?
