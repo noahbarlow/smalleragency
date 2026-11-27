@@ -11,7 +11,7 @@ This system replaces the previous Anybody + Instrument Sans + electric-blue docu
 
 ## 1. The idea
 
-**Serious brand work. Small-team overhead.**
+**Serious brand work.**
 
 Smaller is a Toronto brand, identity and packaging studio. The work is rigorous. The studio model is direct. The design language should make both points without looking corporate, precious or over-produced.
 
@@ -148,17 +148,15 @@ Recommended settings:
 The strongest Smaller headlines use the two families as a conversation:
 
 ```text
-Instrument Serif:  Serious
-Objectivity Bold:  brand work.
-Instrument Italic: Small-team
-Objectivity Bold:  overhead.
+Instrument Serif, White:  Serious
+Objectivity Bold, Citron:  BRAND WORK.
 ```
 
 Do not apply this recipe to every page. A single-family headline is often the more confident choice. The contrast must support meaning, not prove that two fonts were installed.
 
-**Colour-break rule — web and print.** When part of a display headline changes colour, that phrase switches to **Objectivity Bold (700), upright**. The setup can stay Instrument Serif. The accent should read as display type, never as a subtitle or a coloured serif italic. Example: “More of the budget” in white Instrument Serif; “reaches the work.” in Acid Objectivity Bold.
+**Colour-break rule — web and print.** When part of a display headline changes colour, that phrase switches to **Objectivity Bold (700), upright**. The setup can stay Instrument Serif. The accent should read as display type, never as a subtitle or a coloured serif italic. Example: “More of the budget” in white Instrument Serif; “REACHES THE WORK.” in Citron Objectivity Bold.
 
-Set stacked accents in their own line box, with space for the serif descenders. Start around `1.02` leading and `-0.045em` tracking for the bold line, then fit optically. On a narrow column, size to the measure or wrap at whole words. Do not squeeze the type to preserve a desktop break. This rule applies to display headings, not body emphasis, utility labels or type inside client artwork.
+On the homepage, set stacked accent lines in uppercase. Bring the lines closer together while keeping enough space for serif descenders. Start around `1.02` leading and `-0.045em` tracking for the bold line, then fit optically. On a narrow column, size to the measure or wrap at whole words. Do not squeeze the type to preserve a desktop break. This rule applies to display headings, not body emphasis, utility labels or type inside client artwork.
 
 ### Type safeguards
 

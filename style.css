@@ -45,21 +45,20 @@ em{font-weight:400}
 .site-header nav a::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .35s ease}
 .site-header nav a:hover::after{transform:scaleX(1);transform-origin:left}
 
-.hero{position:relative;isolation:isolate;min-height:max(800px,100svh);overflow:hidden;padding:clamp(8.5rem,10.5vw,11.5rem) var(--pad) 4rem;background:radial-gradient(circle at 78% 12%,#7683b5 0,#444d8d 22%,var(--indigo-deep) 58%,#0f123e 100%);color:var(--white)}
-.hero-copy{position:relative;z-index:6;width:min(59vw,1020px)}
+.hero{--hero-art-edge:56vw;position:relative;isolation:isolate;display:grid;align-content:center;min-height:max(800px,100svh);overflow:hidden;padding:clamp(8.5rem,10.5vw,11.5rem) var(--pad) 4rem;background:radial-gradient(circle at 78% 12%,#7683b5 0,#444d8d 22%,var(--indigo-deep) 58%,#0f123e 100%);color:var(--white)}
+.hero-copy{position:relative;z-index:6;min-width:0;width:min(1020px,calc(var(--hero-art-edge) - var(--pad) - clamp(1.2rem,1.8vw,2.5rem)));container-type:inline-size}
 .hero-meta{display:flex;flex-wrap:wrap;gap:.5rem 1.1rem;margin-bottom:clamp(2.5rem,4vw,4.5rem);font-size:.65rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
 .hero-meta span:not(:last-child)::after{content:"/";margin-left:1.1rem;color:var(--acid)}
-.hero h1{display:flex;flex-direction:column;align-items:flex-start;row-gap:clamp(.3rem,.5vw,.6rem);line-height:.79;letter-spacing:-.045em}
+.hero h1{display:flex;flex-direction:column;align-items:flex-start;row-gap:clamp(.1rem,.24vw,.3rem);line-height:.88;letter-spacing:-.045em}
 .hero h1>span{display:block;white-space:nowrap}
-.hero-serif{font-family:var(--serif);font-size:clamp(6.2rem,11.3vw,13.4rem)}
-.hero-serif--offset{font-style:italic;margin-left:.13em}
-.hero-sans{font-family:var(--sans);font-size:clamp(5.1rem,8.9vw,10.8rem);font-weight:700;letter-spacing:-.075em}
-.hero-sans--acid{color:var(--acid);margin-left:.49em}
+.hero-serif{font-family:var(--serif);font-size:clamp(5.5rem,10.7vw,13.4rem)}
+.hero-sans{font-family:var(--sans);font-size:clamp(3.15rem,7.65vw,10.6rem);font-size:min(clamp(3.15rem,7.65vw,10.6rem),12.8cqi);font-weight:700;line-height:.96;letter-spacing:-.048em;text-transform:uppercase}
+.hero-sans--acid{color:var(--acid)}
 .hero-intro{width:min(30rem,37vw);margin-top:clamp(1.8rem,2.5vw,2.8rem);font-size:clamp(1rem,1.2vw,1.32rem);line-height:1.45}
 .hero-scroll{position:absolute;z-index:8;right:var(--pad);bottom:3.3rem;display:flex;align-items:center;gap:1.2rem;font-size:.64rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
 .hero-scroll span{font-size:1.2rem}
 
-.hero-art{position:absolute;z-index:2;inset:clamp(9rem,12vw,12rem) var(--pad) 3.5rem 56%;display:grid;grid-template-columns:1.08fr .92fr;grid-template-rows:1fr 1fr;gap:clamp(.55rem,.85vw,.85rem);pointer-events:none}
+.hero-art{position:absolute;z-index:2;inset:clamp(9rem,12vw,12rem) var(--pad) 3.5rem var(--hero-art-edge);display:grid;grid-template-columns:1.08fr .92fr;grid-template-rows:1fr 1fr;gap:clamp(.55rem,.85vw,.85rem);pointer-events:none}
 .hero-image{position:relative;inset:auto;width:auto;aspect-ratio:auto;overflow:hidden;background:#24263c;box-shadow:none;clip-path:inset(100% 0 0 0);transition:clip-path 1s cubic-bezier(.22,.75,.14,1)}
 .ready .hero-image{clip-path:inset(0)}
 .hero-image picture,.hero-image img{display:block;width:100%;height:100%}
@@ -245,8 +244,7 @@ em{font-weight:400}
 .contact footer a{display:inline-block;min-height:24px;padding:.3rem 0;text-decoration:underline;text-underline-offset:.2em}
 
 @media (max-width:1100px){
-  .hero-copy{width:68vw}
-  .hero-art{left:51%}
+  .hero{--hero-art-edge:51vw}
   .hero-intro{width:min(27rem,44vw)}
   .no-one-grid{grid-template-columns:1fr;gap:4rem;align-items:start}
   .work-intro{display:block;min-height:0;padding:2rem 0 0}
@@ -271,18 +269,15 @@ em{font-weight:400}
   .wordmark{width:5.35rem}
   .site-header nav{gap:1.05rem;font-size:.57rem}
 
-  .hero{min-height:1120px;padding:7.3rem var(--pad) 2rem}
+  .hero{min-height:100svh;align-content:start;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(clamp(15rem,58vw,24rem),1fr);gap:clamp(2.75rem,9vw,4rem);padding:6.75rem var(--pad) 2rem}
   .hero-copy{width:100%}
   .hero-meta{gap:.45rem .72rem;margin-bottom:2.5rem;font-size:.5rem}
   .hero-meta span:not(:last-child)::after{margin-left:.72rem}
   .hero-serif{font-size:clamp(4.95rem,23vw,6.6rem)}
-  .hero-sans{font-size:clamp(3.85rem,18.2vw,5.2rem)}
-  .hero h1{row-gap:.35rem;line-height:.8}
-  .hero-serif--offset{margin-left:0}
-  .hero-sans--acid{margin-left:0}
-  .hero-intro{width:74vw;margin-top:2.3rem;font-size:.94rem}
+  .hero-sans{font-size:clamp(2.8rem,15.5vw,5.8rem);font-size:min(clamp(2.8rem,15.5vw,5.8rem),12.8cqi)}
+  .hero-intro{width:min(27rem,100%);margin-top:1.4rem;font-size:.94rem}
   .hero-scroll{display:none}
-  .hero-art{inset:61% var(--pad) 2rem;grid-template-columns:1.05fr .95fr;gap:.55rem}
+  .hero-art{position:relative;inset:auto;min-width:0;grid-template-columns:1.05fr .95fr;grid-template-rows:repeat(2,minmax(0,1fr));gap:.55rem}
   .hero-art-label{top:-2rem;right:0;font-size:.56rem;padding:.55rem .65rem}
 
   .hello{grid-template-columns:1fr;gap:4.5rem;padding:7rem var(--pad) 8rem}
@@ -386,7 +381,6 @@ em{font-weight:400}
   .wordmark{width:4.9rem}
   .site-header nav{gap:.68rem;font-size:.5rem;letter-spacing:.05em}
   .hero-serif{font-size:4.75rem}
-  .hero-sans{font-size:3.7rem}
   .no-one h2{font-size:4.1rem}
   .no-one li{font-size:2.15rem}
   .work-intro h2{font-size:5.75rem}
@@ -406,31 +400,32 @@ em{font-weight:400}
   .hero-image{clip-path:none}
 }
 
-/* Two-tone display headings: serif setup, Objectivity Bold colour break.
+/* Two-tone homepage headings: serif setup, uppercase Objectivity Bold accent.
    Fit the second line to its real column; never squeeze the glyphs to fit. */
 h2.accent-heading{container-type:inline-size;min-inline-size:0;line-height:.93}
 .heading-accent{
   display:block;
-  margin-block-start:.21em;
+  margin-block-start:var(--heading-accent-gap,.11em);
   color:var(--heading-accent-color,var(--indigo));
   font-family:var(--sans);
   font-style:normal;
   font-weight:700;
   font-size:.84em;
-  font-size:min(.9em,max(var(--heading-accent-floor,2.15rem),var(--heading-accent-fit,15cqi)));
-  line-height:1.02;
-  letter-spacing:-.045em;
+  font-size:min(.9em,max(var(--heading-accent-floor,2.125rem),var(--heading-accent-fit,12.8cqi)));
+  line-height:.99;
+  letter-spacing:-.048em;
+  text-transform:uppercase;
   overflow-wrap:normal;
   word-break:normal;
   hyphens:none;
   text-wrap:balance
 }
-.hello .heading-accent{--heading-accent-fit:19cqi}
-.work-intro .heading-accent{--heading-accent-fit:19cqi;--heading-accent-color:var(--acid)}
-.case .heading-accent{--heading-accent-fit:30cqi;--heading-accent-color:var(--orange)}
-.dime-feature-copy .heading-accent{--heading-accent-fit:48cqi;--heading-accent-color:var(--acid)}
-.thinking .heading-accent{--heading-accent-fit:12.4cqi}
-.services .heading-accent{--heading-accent-fit:14.4cqi}
-.studio-copy .heading-accent{--heading-accent-fit:11cqi;--heading-accent-floor:1.875rem;--heading-accent-color:var(--acid)}
+.hello .heading-accent{--heading-accent-fit:16.7cqi}
+.work-intro .heading-accent{--heading-accent-fit:16.9cqi;--heading-accent-color:var(--acid)}
+.case .heading-accent{--heading-accent-gap:.22em;--heading-accent-fit:24cqi;--heading-accent-color:var(--orange)}
+.dime-feature-copy .heading-accent{--heading-accent-fit:42cqi;--heading-accent-color:var(--acid)}
+.thinking .heading-accent{--heading-accent-fit:9.8cqi}
+.services .heading-accent{--heading-accent-gap:.22em;--heading-accent-fit:12.5cqi}
+.studio-copy .heading-accent{--heading-accent-gap:.22em;--heading-accent-fit:8.85cqi;--heading-accent-floor:1.875rem;--heading-accent-color:var(--acid)}
 @media(max-width:760px){.studio-copy h2.accent-heading{font-size:clamp(2.75rem,14.1vw,4.55rem)}}
-.contact .heading-accent{--heading-accent-fit:13cqi;--heading-accent-color:currentColor}
+.contact .heading-accent{--heading-accent-gap:.22em;--heading-accent-fit:11.3cqi;--heading-accent-color:currentColor}
