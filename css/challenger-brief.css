@@ -302,7 +302,25 @@
   .brief-promo-visual img,.brief-index-cover::before,.brief-issue-cover,.brief-issue-cover img,.brief-index-cover span{transform:none;}
 }
 
-/* Keep same-colour editorial italics; use a bold sans for colour accents. */
-:is(.brief-promo h2,.brief-index-copy h1,.brief-archive-head h2,.brief-issue-hero h1,.brief-hype h2,.brief-close h2):has(>em){container-type:inline-size;line-height:.95}
-:is(.brief-promo h2,.brief-index-copy h1,.brief-archive-head h2,.brief-issue-hero h1,.brief-hype h2,.brief-close h2)>em{font-family:var(--sans);font-style:normal;font-weight:700;font-size:.78em;font-size:min(.8em,16cqi);line-height:1.06;letter-spacing:-.045em}
-:is(.brief-promo h2,.brief-index-copy h1,.brief-issue-hero h1,.brief-hype h2)>em{margin-block-start:.2em}
+/* Editorial display accents only. Story copy keeps its existing italics. */
+:is(.brief-promo h2,.brief-index-copy h1,.brief-archive-head h2,.brief-issue-hero h1,.brief-hype h2,.brief-close h2):has(>em){
+  container-type:inline-size;
+  max-inline-size:none;
+  min-inline-size:0;
+  line-height:.98
+}
+:is(.brief-promo h2,.brief-index-copy h1,.brief-archive-head h2,.brief-issue-hero h1,.brief-hype h2,.brief-close h2)>em{
+  display:block;
+  margin-block-start:.31em;
+  font:700 min(.77em,var(--display-fit,15cqi))/1.02 var(--sans);
+  letter-spacing:-.045em;
+  text-transform:uppercase;
+  white-space:normal;
+  text-wrap:balance;
+  overflow-wrap:normal;
+  word-break:normal;
+  hyphens:none
+}
+.brief-index-copy h1{--display-fit:23cqi}
+.brief-issue-hero h1{--display-fit:13cqi}
+.brief-hype h2{--display-fit:14cqi}

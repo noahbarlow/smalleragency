@@ -156,7 +156,7 @@ Do not apply this recipe to every page. A single-family headline is often the mo
 
 **Colour-break rule — web and print.** When part of a display headline changes colour, that phrase switches to **Objectivity Bold (700), upright**. The setup can stay Instrument Serif. The accent should read as display type, never as a subtitle or a coloured serif italic. Example: “More of the budget” in white Instrument Serif; “REACHES THE WORK.” in Citron Objectivity Bold.
 
-On the homepage, set stacked accent lines in uppercase. Bring the lines closer together while keeping enough space for serif descenders. Start around `1.02` leading and `-0.045em` tracking for the bold line, then fit optically. On a narrow column, size to the measure or wrap at whole words. Do not squeeze the type to preserve a desktop break. This rule applies to display headings, not body emphasis, utility labels or type inside client artwork.
+Across the website, set the second font in a paired display heading in uppercase. Keep the original words in the source and apply caps visually. Give the accent its own line, with enough clearance for serif descenders; size it to the column and break between words. Leave single-face headings, body emphasis and client artwork as they are. Start around `1.02` leading and `-0.045em` tracking for the bold line, then fit optically. On a narrow column, size to the measure or wrap at whole words. Do not squeeze the type to preserve a desktop break. This rule applies to display headings, not body emphasis, utility labels or type inside client artwork.
 
 ### Type safeguards
 

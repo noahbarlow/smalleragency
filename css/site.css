@@ -1672,3 +1672,22 @@ a{overflow-wrap:normal}
   .notes-index-hero h1{font-size:clamp(4.5rem,21vw,7rem)}
   .note-next a{align-items:flex-start}.note-next i{font-size:3rem}
 }
+
+/* A named example inside the service, with the original pack shown in full. */
+.service-case-spotlight{background:var(--paper-2)}
+.service-case-spotlight--peller{background:#fff}
+.service-case-grid{
+  display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);
+  align-items:center;gap:clamp(2rem,5vw,6rem)
+}
+.service-case-copy h2{max-inline-size:13ch;margin:1.1rem 0 1.5rem;font-size:clamp(2.5rem,5vw,5.2rem);line-height:.94;text-wrap:balance}
+.service-case-copy>p:not(.eyebrow){max-inline-size:36rem;line-height:1.55}
+.service-case-copy .text-link,.folio-closer .text-link{
+  display:inline-block;margin-block-start:1.5rem;padding-block-end:.4rem;border-block-end:1px solid currentColor;
+  font-family:var(--font-utility);font-size:.69rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase
+}
+.service-case-art{display:grid;min-inline-size:0;align-items:center;background:#fff}
+.service-case-art img{display:block;inline-size:100%;block-size:auto}
+@media (max-width:760px){
+  .service-case-grid{grid-template-columns:minmax(0,1fr)}
+}

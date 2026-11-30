@@ -15,11 +15,6 @@
 .pfv-kicker,.pfv-section-number{font-size:.64rem;font-weight:700;line-height:1.35;letter-spacing:.1em;text-transform:uppercase}
 .pfv-section-head{display:grid;grid-template-columns:minmax(9rem,.35fr) minmax(0,1.05fr) minmax(18rem,.6fr);gap:clamp(2rem,5vw,6rem);align-items:start;margin-bottom:clamp(4.5rem,8vw,8rem)}
 .pfv-section-head h2,.pfv-method h2,.pfv-occasion h2,.pfv-result h2,.pfv-close h2{font-family:var(--serif);font-size:clamp(4.8rem,8.2vw,9.6rem);font-weight:400;line-height:.78;letter-spacing:-.045em}
-/* Case-study colour breaks use the studio display pairing. */
-:is(.pfv-section-head,.pfv-method,.pfv-occasion,.pfv-result,.pfv-close) h2:has(>em){container-type:inline-size;line-height:.95}
-:is(.pfv-section-head,.pfv-method,.pfv-occasion,.pfv-result,.pfv-close) h2>em{font-family:var(--sans);font-style:normal;font-weight:700;font-size:.78em;font-size:min(.8em,16cqi);line-height:1.06;letter-spacing:-.045em}
-:is(.pfv-section-head,.pfv-method,.pfv-occasion,.pfv-result,.pfv-close) h2>br:has(+em){display:none}
-:is(.pfv-section-head,.pfv-method,.pfv-occasion,.pfv-result,.pfv-close) h2>br+em{display:block;margin-block-start:.2em}
 .pfv-section-copy{padding-top:.55rem}
 .pfv-section-copy p{max-width:37rem;font-size:clamp(.98rem,1.12vw,1.2rem)}
 .pfv-section-copy p+p{margin-top:1.15rem}
@@ -30,7 +25,7 @@
 .pfv-kicker{color:var(--pfv-acid)}
 .pfv-hero h1{margin:clamp(3rem,5vw,5.5rem) 0 2.5rem;font-family:var(--serif);font-size:clamp(5.5rem,9.2vw,11.2rem);font-weight:400;line-height:.76;letter-spacing:-.05em}
 .pfv-hero h1 span,.pfv-hero h1 em{display:block}
-.pfv-hero h1 em{max-width:7ch;color:var(--pfv-acid);font-family:var(--sans);font-size:.75em;font-style:normal;font-weight:700;line-height:.87;letter-spacing:-.075em}
+.pfv-hero h1 em{color:var(--pfv-acid)}
 .pfv-hero-dek{max-width:40rem;margin-top:auto;padding-bottom:clamp(2.5rem,4vw,4rem);font-size:clamp(1rem,1.22vw,1.3rem)}
 .pfv-hero-foot{display:flex;justify-content:space-between;gap:2rem;padding-bottom:1.25rem;font-size:.57rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
 .pfv-hero-art{position:relative;z-index:3;align-self:center;padding:clamp(.8rem,1.25vw,1.25rem);background:var(--pfv-cream);color:var(--pfv-ink);box-shadow:clamp(.5rem,.75vw,.8rem) clamp(.5rem,.75vw,.8rem) 0 var(--pfv-acid);opacity:0;transform:translateY(1.5rem);transition:opacity .7s ease .12s,transform 1.05s cubic-bezier(.22,.75,.14,1) .12s}
@@ -160,7 +155,6 @@
   .pfv-hero::after{display:none}
   .pfv-hero-copy{min-height:0;width:100%}
   .pfv-hero h1{margin:4rem 0 2rem;font-size:clamp(4.6rem,20.5vw,6.2rem);line-height:.78}
-  .pfv-hero h1 em{font-size:.72em;line-height:.9}
   .pfv-hero-dek{max-width:32rem;padding:0;font-size:.98rem}
   .pfv-hero-foot{margin-top:3rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.35);font-size:.48rem}
   .pfv-hero-art{width:calc(100% - .8rem);align-self:flex-start;margin-left:0;box-shadow:.65rem .65rem 0 var(--pfv-acid)}
@@ -237,3 +231,27 @@
   html{scroll-behavior:auto}
   .pfv-hero-art,[data-reveal],.pfv-photo img,.pfv-family-grid img,.pfv-close-row>a,.pfv-next b{transition:none!important;transform:none!important;opacity:1!important;clip-path:none!important}
 }
+
+/* Preserve the case palette; let each type pair fit its own editorial column. */
+:is(.pfv-hero h1,.pfv-section-head h2,.pfv-method h2,.pfv-occasion h2,.pfv-result h2,.pfv-close h2):has(>em){
+  container-type:inline-size;
+  min-inline-size:0;
+  line-height:.98
+}
+:is(.pfv-hero h1,.pfv-section-head h2,.pfv-method h2,.pfv-occasion h2,.pfv-result h2,.pfv-close h2)>em{
+  display:block;
+  margin-block-start:.31em;
+  font:700 min(.82em,var(--display-fit,15cqi))/1.02 var(--sans);
+  letter-spacing:-.045em;
+  text-transform:uppercase;
+  white-space:normal;
+  text-wrap:balance;
+  overflow-wrap:normal;
+  word-break:normal;
+  hyphens:none
+}
+:is(.pfv-section-head,.pfv-method,.pfv-occasion,.pfv-result,.pfv-close) h2>br:has(+em){display:none}
+.pfv-hero h1{--display-fit:13.2cqi}
+.pfv-occasion h2{--display-fit:14cqi}
+.pfv-close-related{grid-column:1/-1}
+.pfv-close-related a{text-decoration:underline;text-underline-offset:.2em}
