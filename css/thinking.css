@@ -13,7 +13,7 @@
 .thinking-masthead{display:grid;grid-template-columns:1.2fr 1fr;align-items:end;gap:4rem;padding:2.5rem var(--pad) 3.25rem;max-width:1760px;margin:auto}
 .thinking-masthead h1{font-family:var(--serif);font-size:clamp(6rem,12.2vw,12rem);letter-spacing:-.055em;line-height:.86}
 .thinking-masthead>p{max-width:31rem;padding-bottom:.25rem;font-size:clamp(1rem,1.35vw,1.25rem);line-height:1.55}
-.thinking-nav{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;gap:2rem;align-items:center;margin-inline:var(--pad);border-block:1px solid var(--thinking-rule);background:var(--paper);font-size:.875rem;font-weight:700}
+.thinking-nav{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;gap:2rem;align-items:center;margin-inline:var(--pad);border-block:1px solid var(--thinking-rule);background:var(--paper);font-size:.875rem;font-weight:500}
 .thinking-nav-links{display:flex;gap:2rem;flex-wrap:wrap}
 .thinking-nav a{display:flex;align-items:center;min-height:60px;padding-block:.75rem}
 .thinking-nav a:hover{text-decoration:underline;text-underline-offset:5px}
@@ -21,16 +21,16 @@
 .thinking-page section[id]{scroll-margin-top:6.5rem}
 .brief-feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(2rem,5vw,5rem);row-gap:2.75rem;padding:3rem var(--pad) 0;max-width:1760px;margin:auto}
 .brief-feature-copy{align-self:center;padding-block:.25rem 1rem}
-.feature-label{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem 1rem;color:var(--indigo);font-size:.875rem;font-weight:700}
+.feature-label{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem 1rem;color:var(--indigo);font-size:.875rem;font-weight:500}
 .feature-label span{color:var(--ink);background:var(--acid);padding:.3rem .5rem;font-size:.75rem;font-weight:400}
 .feature-date{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;margin-top:.85rem;font-size:.8125rem;color:#514f4b}
 .brief-feature h2{margin-top:1.6rem;max-width:17ch;font-family:var(--serif);font-size:clamp(3rem,4.7vw,5rem);letter-spacing:-.025em;line-height:1.01;text-wrap:balance}
 .brief-feature h2 a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.08em}
 .feature-deck{max-width:34rem;margin-top:1.5rem;line-height:1.55}
 .feature-actions{display:flex;align-items:center;flex-wrap:wrap;gap:1rem 1.75rem;margin-top:1.8rem}
-.thinking-button{display:inline-flex;min-height:48px;justify-content:center;align-items:center;padding:.85rem 1.25rem;background:var(--indigo-deep);color:var(--white);font-size:.875rem;font-weight:700}
+.thinking-button{display:inline-flex;min-height:48px;justify-content:center;align-items:center;padding:.85rem 1.25rem;background:var(--indigo-deep);color:var(--white);font-size:.875rem;font-weight:500}
 .thinking-button:hover{background:var(--indigo)}
-.text-link{display:inline-flex;align-items:center;flex-wrap:wrap;gap:.4rem .65rem;min-height:44px;width:fit-content;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px;font-size:.875rem;font-weight:700}
+.text-link{display:inline-flex;align-items:center;flex-wrap:wrap;gap:.4rem .65rem;min-height:44px;width:fit-content;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px;font-size:.875rem;font-weight:500}
 .text-link:hover{text-decoration-thickness:2px}
 .link-detail{font-size:.75rem;font-weight:400}
 .brief-feature-image{display:flex;flex-direction:column;min-width:0}
@@ -39,7 +39,7 @@
 .brief-feature-image figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.2rem 1rem;margin-top:.65rem;font-size:.75rem;line-height:1.5;color:#514f4b}
 .brief-feature-image figcaption a{text-decoration:underline;text-underline-offset:3px}
 .brief-recent{grid-column:1/-1;display:grid;grid-template-columns:.75fr 1fr 1fr;gap:3rem;padding-block:1.5rem 2rem;border-block:1px solid var(--thinking-rule)}
-.brief-recent-heading h3{font-size:.875rem;font-weight:700}
+.brief-recent-heading h3{font-size:.875rem;font-weight:500}
 .brief-recent-heading .text-link{font-size:.8125rem;font-weight:400;margin-top:.3rem}
 .brief-recent-link>span{display:flex;flex-wrap:wrap;gap:.4rem 1rem;font-size:.75rem;color:#514f4b}
 .brief-recent-link strong{display:block;margin-top:.6rem;font-family:var(--serif);font-size:1.8rem;font-weight:400;letter-spacing:-.015em;line-height:1.08;max-width:27ch}
@@ -58,10 +58,10 @@
 .note{border-top:1px solid var(--thinking-rule);min-width:0}
 .note-link{display:flex;flex-direction:column;align-items:start;height:100%;padding:1.75rem 0 2rem}
 .note-meta{display:flex;flex-wrap:wrap;gap:.5rem 1rem;justify-content:space-between;width:100%;font-size:.75rem;color:#514f4b}
-.note-meta span:first-child{color:var(--indigo);font-weight:700}
+.note-meta span:first-child{color:var(--indigo);font-weight:500}
 .note h3{font-family:var(--serif);font-size:clamp(1.9rem,2.65vw,2.75rem);line-height:1.06;letter-spacing:-.015em;max-width:29ch;margin:.9rem 0 .8rem;text-wrap:balance}
 .note-summary{max-width:35rem;line-height:1.5}
-.note-action{font-size:.8125rem;font-weight:700;margin-top:auto;padding-top:1.25rem;text-decoration:underline;text-underline-offset:5px}
+.note-action{font-size:.8125rem;font-weight:500;margin-top:auto;padding-top:1.25rem;text-decoration:underline;text-underline-offset:5px}
 .note-link:hover h3{color:var(--indigo)}
 .note-link:hover .note-action{text-decoration-thickness:2px}
 .thinking-playbooks{background:var(--indigo-deep);color:var(--white)}
@@ -79,16 +79,16 @@
 .tool-list{border-top:1px solid var(--thinking-rule)}
 .tool{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) auto;align-items:center;gap:2rem;padding:1.8rem 0;border-bottom:1px solid var(--thinking-rule)}
 .tool h3{font-family:var(--serif);font-size:clamp(1.9rem,2.8vw,3rem);line-height:1.08;letter-spacing:-.015em}
-.tool>span{font-size:.8125rem;font-weight:700;text-decoration:underline;text-underline-offset:5px}
+.tool>span{font-size:.8125rem;font-weight:500;text-decoration:underline;text-underline-offset:5px}
 .tool:hover h3{color:var(--indigo)}
 .thinking-newsletter{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,6vw,6rem);padding:clamp(3rem,5vw,5rem) var(--pad);background:var(--powder)}
 .thinking-newsletter h2{font-family:var(--serif);font-size:clamp(2.75rem,4.4vw,4.5rem);line-height:1;letter-spacing:-.025em;margin-bottom:1rem}
 .thinking-newsletter>div>p{max-width:28rem;line-height:1.55}
 .newsletter-fields{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.6rem 0}
-.newsletter-fields label{grid-column:1/-1;font-size:.8125rem;font-weight:700}
+.newsletter-fields label{grid-column:1/-1;font-size:.8125rem;font-weight:500}
 .newsletter-fields input{width:100%;min-width:0;min-height:52px;border:1px solid var(--ink);border-right:0;border-radius:0;background:transparent;padding:.85rem 1rem;font:inherit;font-size:1rem;color:var(--ink)}
 .newsletter-fields input::placeholder{color:#424752;opacity:1}
-.newsletter-fields button{min-height:52px;border:1px solid var(--indigo-deep);border-radius:0;background:var(--indigo-deep);color:var(--white);padding:.8rem 1rem;font:inherit;font-size:.875rem;font-weight:700;cursor:pointer}
+.newsletter-fields button{min-height:52px;border:1px solid var(--indigo-deep);border-radius:0;background:var(--indigo-deep);color:var(--white);padding:.8rem 1rem;font:inherit;font-size:.875rem;font-weight:500;cursor:pointer}
 .newsletter-fields button:hover{background:var(--indigo)}
 .newsletter-fields button:disabled{cursor:default}
 .brief-signup-meta{margin-top:1rem;font-size:.75rem;line-height:1.55;max-width:45rem}
