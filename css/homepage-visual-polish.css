@@ -1,0 +1,60 @@
+/* Smaller’s blue can on the existing homepage hero. */
+.hero-art--blue-can{
+  inset:clamp(6.6rem,9.35vw,10.6rem) var(--pad) clamp(5rem,7.3vw,7.2rem) var(--hero-art-edge);
+  grid-template: minmax(0,1fr) / minmax(0,1fr);
+  place-items:center;
+  gap:0;
+}
+.hero-can{display:grid;place-items:center;width:100%;height:100%;max-height:54rem;min-height:0;margin:0}
+.hero-can picture{display:block;width:100%;height:100%;min-height:0}
+.hero-can img{
+  display:block;width:100%;height:100%;object-fit:contain;
+  filter:drop-shadow(.8rem 1.25rem 1.15rem rgb(6 9 38 / .31));
+  /* Portrait crop calibrated to the existing tall-can envelope. */
+  transform:rotate(2deg) scale(.955,1.04);
+}
+@media(max-width:760px){
+  .hero:has(.hero-art--blue-can){grid-template-rows:auto auto;row-gap:clamp(1rem,4.6vw,2rem)}
+  .hero-art--blue-can{inset:auto;height:clamp(18.75rem,98vw,31rem)}
+  .hero-can img{transform:scale(.955,1.04);filter:drop-shadow(.4rem .8rem .85rem rgb(6 9 38 /.3))}
+}
+
+/* Proper names stay in a single upright face. Section statements may still use paired display type. */
+.case h2.project-name,.dime-feature-copy h2.project-name,
+.project-feature-copy h2.project-name,.case-hero h1.project-name{
+  color:inherit;font-family:var(--serif);font-weight:400;font-style:normal;
+  line-height:.94;letter-spacing:-.035em;text-transform:none;
+  word-break:normal;overflow-wrap:normal;hyphens:none;text-wrap:balance;
+}
+.case h2.project-name{font-size:clamp(4rem,9.2vw,10rem)}
+.dime-feature-copy h2.project-name{font-size:clamp(4rem,7.7vw,9rem)}
+.project-feature-copy h2.project-name{font-size:clamp(4.2rem,8.3vw,9rem)}
+.case-hero h1.project-name{font-size:clamp(4.1rem,8.1vw,9rem)}
+.case-copy>div:first-child:has(.project-name){row-gap:1.45rem}
+.dime-feature-copy:has(.project-name),.case-hero-copy:has(.project-name),.project-feature-copy:has(.project-name){row-gap:1.25rem}
+
+/* Keep the contact headline full span, then reserve a real lane for the sticker. */
+.contact-copy{max-width:none}
+.contact h2{max-width:80vw}
+.contact-details{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,max-content);
+  align-items:center;column-gap:clamp(2.75rem,6vw,7rem);
+}
+.contact-action{min-width:0}
+.contact-dek{max-width:37rem;font-size:clamp(1rem,1.2vw,1.3rem);margin-bottom:2.3rem}
+.contact-details .contact-note{
+  position:relative;inset:auto;justify-self:end;align-self:center;
+  width:max-content;max-width:100%;
+  margin:.55rem .5rem .55rem .5rem;white-space:nowrap;
+}
+@media(max-width:900px){
+  .contact-details{grid-template-columns:minmax(0,1fr);gap:clamp(1.65rem,5vw,3rem)}
+  .contact-details .contact-note{width:min(100%,19rem);white-space:normal;text-wrap:balance}
+}
+@media(max-width:760px){
+  .contact h2{max-width:none}
+  .contact-details .contact-note{width:min(calc(100% - 1rem),15rem);margin:.35rem .45rem;font-size:1.8rem}
+  .case h2.project-name,.dime-feature-copy h2.project-name,.project-feature-copy h2.project-name,.case-hero h1.project-name{
+    font-size:clamp(3.75rem,13vw,6.8rem)
+  }
+}
