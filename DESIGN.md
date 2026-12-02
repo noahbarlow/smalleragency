@@ -509,3 +509,10 @@ Every major page and case study needs its own 1200 × 630 px Open Graph image.
 - Objectivity Regular, Medium and Bold: use the licensed files in the active Smaller asset library.
 - Current digital reference: the approved 2026 Smaller Agency website concept.
 
+
+
+## 16. Thinking library refinement — 2 December 2026
+
+The Thinking page uses a quieter editorial scale within the same brand. A single serif masthead leads into one photographic feature, followed by readable article entries. Section navigation and topic filters do the organising. Indigo groups playbooks; Powder gives the newsletter a clear home; Acid marks the latest Brief. Avoid duplicate covers, decorative text tiles and oversized introductions between sections.
+
+This refinement is scoped to the Thinking index. See [Thinking page maintenance](docs/thinking-page.md) for its content structure and update process.
