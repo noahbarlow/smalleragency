@@ -58,3 +58,16 @@
     font-size:clamp(3.75rem,13vw,6.8rem)
   }
 }
+.dime-feature + .services {
+  padding-top: clamp(4.5rem, 7vw, 8rem);
+}
+
+@media (max-width: 760px) {
+  .dime-feature + .services {
+    padding-top: clamp(3.5rem, 9vw, 5rem);
+  }
+
+  .work-intro-copy .eyebrow {
+    margin-bottom: clamp(4rem, 14vw, 7rem);
+  }
+}
