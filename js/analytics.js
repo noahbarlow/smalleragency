@@ -80,7 +80,7 @@
       window.smallerTrack('service_link_clicked', { service_page: href.replace('.html', ''), page_path: location.pathname });
       return;
     }
-    if (/supa-power|bestdish|grolsch|edwin-county-farms|lob/.test(href)) {
+    if (/supa-power|rich-and-robbi|grolsch|edwin-county-farms|lob/.test(href)) {
       window.smallerTrack('case_study_clicked', { case_study: href.replace('.html', ''), page_path: location.pathname });
       return;
     }
