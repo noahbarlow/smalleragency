@@ -1,0 +1,140 @@
+@font-face {
+  font-family: Case Objectivity;
+  src: url("../assets/fonts/objectivity-regular.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: Case Objectivity;
+  src: url("../assets/fonts/objectivity-bold.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: Case Instrument;
+  src: url("../assets/fonts/instrument-serif-regular.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: Case Instrument;
+  src: url("../assets/fonts/instrument-serif-italic.woff2") format("woff2");
+  font-style: italic;
+  font-display: swap;
+}
+
+.case-refresh {
+  --case-reading: #e1d4c7;
+  --case-dark: #171b54;
+  --case-light: #fbfbf7;
+  --case-signal: #e2ff08;
+  --case-display: "Case Instrument", Georgia, serif;
+  --case-body: "Case Objectivity", Arial, sans-serif;
+  --font-display: var(--case-display);
+  --font-body: var(--case-body);
+  --font-utility: var(--case-body);
+  background: var(--case-reading);
+  color: #080909;
+  font-family: var(--case-body);
+}
+
+.case-refresh main :is(h1,h2) {
+  font-family: var(--case-display);
+  font-weight: 400;
+  font-variation-settings: normal;
+  line-height: .94;
+  letter-spacing: -.035em;
+  overflow-wrap: normal;
+  hyphens: none;
+}
+.case-refresh main :is(h3,figcaption,.eyebrow,.code,.runhead) {
+  font-family: var(--case-body);
+}
+.case-refresh main :is(.section:not(.inverse):not(.case-dark):not(.case-soft),.case-at-glance,.page-section--paper) {
+  background-color: var(--case-reading);
+}
+.case-refresh main :is(.inverse,.case-dark) {
+  background-color: var(--case-dark);
+  color: var(--case-light);
+}
+.case-refresh main :is(.folio-hero:not(.folio-hero--overlay),.pfv-hero,.page-hero--indigo) {
+  background: var(--case-dark);
+  color: var(--case-light);
+}
+.case-refresh main :is(.folio-hero-copy,.pfv-hero-copy) :is(h1,.lead,.eyebrow,.code,.pfv-kicker,.pfv-hero-dek) {
+  color: var(--case-light);
+}
+.case-refresh main :is(.folio-hero h1,.pfv-hero h1,.feature-caption .name,.page-hero h1) {
+  font-size: clamp(3.25rem,6vw,7.25rem);
+  max-width: 14ch;
+  text-wrap: balance;
+}
+.case-refresh main .feature-caption {
+  width: min(43rem,calc(100% - 2rem));
+  color: var(--case-light);
+  background: var(--case-dark);
+  border: 0;
+  padding: clamp(1.4rem,3.6vw,3.4rem);
+}
+.case-refresh main .feature-caption :is(.code,.eyebrow,.pilsner-hero-deck) {
+  color: var(--case-light);
+}
+.case-refresh main .feature-caption .eyebrow { color: var(--case-signal); }
+.case-refresh .site-header,
+.case-refresh .site-footer { font-family: var(--case-body); }
+.case-refresh .site-header { background: var(--case-light); }
+.case-refresh .site-header .header-brief {
+  background: var(--case-dark);
+  color: var(--case-light);
+}
+.case-refresh .site-header .bar nav a.active { border-color: var(--case-dark); }
+.case-refresh :focus-visible { outline: 3px solid #404885; outline-offset: 4px; }
+
+/* The single-image legacy heroes use the same copy / image split as the featured work. */
+.case-refresh main .feature:not(.frames):has(.feature-caption h1) {
+  height: auto;
+  min-height: 0;
+}
+.case-refresh main .feature:not(.frames):has(.feature-caption h1) .feature-stage {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  height: auto;
+  min-height: clamp(29rem, 59vw, 49rem);
+  background: var(--case-dark);
+}
+.case-refresh main .feature:not(.frames):has(.feature-caption h1) .feature-frame {
+  position: relative;
+  grid-area: 1 / 2;
+  min-height: 0;
+  transform: none;
+}
+.case-refresh main .feature:not(.frames):has(.feature-caption h1) .feature-frame img {
+  position: absolute;
+  inset: 0;
+}
+.case-refresh main .feature:not(.frames):has(.feature-caption h1) .feature-caption {
+  position: relative;
+  inset: auto;
+  grid-area: 1 / 1;
+  align-self: center;
+  width: 100%;
+}
+
+@media (max-width: 760px) {
+  .case-refresh main .feature:not(.frames):has(.feature-caption h1) .feature-stage {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+  }
+  .case-refresh main .feature:not(.frames):has(.feature-caption h1) .feature-caption { grid-area: 1 / 1; }
+  .case-refresh main .feature:not(.frames):has(.feature-caption h1) .feature-frame {
+    grid-area: 2 / 1;
+    aspect-ratio: 4 / 3;
+  }
+}
+
+@media (max-width: 600px) {
+  .case-refresh main :is(.folio-hero h1,.pfv-hero h1,.feature-caption .name,.page-hero h1) {
+    font-size: clamp(2.65rem,10vw,4rem);
+  }
+  .case-refresh .site-header .bar { gap: .75rem; grid-template-columns: auto minmax(0,1fr); }
+  .case-refresh .site-header .bar nav { justify-self: end; gap: .75rem; }
+  .case-refresh .site-header .bar .header-brief { display: none; }
+}
